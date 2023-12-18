@@ -8,3 +8,4 @@
 
 1. Update `iOS Deployment Target` in project file
 2. Update `iOS Deployment Target` in `podspec` file
+3. Update `iOS Deployment Target` in `Podfile`
