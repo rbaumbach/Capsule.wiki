@@ -9,4 +9,4 @@
 1. Update `iOS Deployment Target` in project file
 2. Update `iOS Deployment Target` in `Capsule.podspec`
 3. Update `iOS Deployment Target` in `Podfile`
-4. Update `iOS Deployment Target` in `README.md`
+4. Update `iOS Deployment Target` badge in `README.md`
